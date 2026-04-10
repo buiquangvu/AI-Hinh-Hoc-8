@@ -1,0 +1,9 @@
+streamlit
+plotly
+numpy
+streamlit-plotly-events
+sympy
+matplotlib
+python-dotenv
+openai
+
